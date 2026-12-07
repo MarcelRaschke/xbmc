@@ -1,0 +1,6 @@
+merge_duration_seconds=180
+build_duration_seconds=120
+build_status=PASS
+conflict_markers_found=0
+merge_branch=claude/chatdev-phase-two-8ULXR
+files_changed=25
