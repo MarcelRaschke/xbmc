@@ -1,0 +1,4 @@
+{
+  "test_suite": "ChatDev Hardware Rendering Verification",
+  "timestamp": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+  "results": [
