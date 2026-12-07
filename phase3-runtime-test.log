@@ -23,3 +23,12 @@
 [0;32m=== Step 1: Build Artifact Verification ===[0m
 
 [1;33m[WARN][0m Could not locate main Kodi binary
+
+[0;32m=== ChatDev Runtime Testing ===[0m
+
+[0;34m[Test][0m Build directory: build
+[0;34m[Test][0m Results file: phase3-test-results.json
+
+[0;32m=== Step 1: Build Artifact Verification ===[0m
+
+[1;33m[WARN][0m Could not locate main Kodi binary

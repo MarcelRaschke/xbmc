@@ -269,3 +269,5 @@ exclude_dll.txt
 
 # clangd index
 .cache/
+build-output.log
+phase4-skill-update.log
