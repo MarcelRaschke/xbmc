@@ -45,7 +45,7 @@ jobs:
           sudo apt install -y libglew-dev libwayland-dev libxkbcommon-dev waylandpp-dev wayland-protocols
           sudo apt install -y libgbm-dev libinput-dev libxkbcommon-dev
           sudo apt install -y doxygen libcap-dev libsndio-dev libmariadbd-dev
-          sudo apt install -y libdisplay-info-dev
+          sudo apt install -y libdav1d-dev libdisplay-info-dev
           sudo apt install -y ccache
 
       - name: Restore ccache
